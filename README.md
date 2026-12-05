@@ -1,5 +1,27 @@
 # PerthSaver
 
+<!-- SIRE-FLEET-STATUS:BEGIN -->
+## Current status (5 Dec 2026)
+
+_This section is generated from the repository and from a cloud capture run. It replaces older status text and is not a release certificate._
+
+| Item | Status |
+|---|---|
+| Latest commit on `main` | `89d97fc` (2026-11-24): Harden completion-laws docs with honesty banner and fail-closed wording. (#13) |
+| Stack | react + vite + express |
+| Version (package.json) | 1.0.0 |
+| Open pull requests | 2. Newest: #9 2026-11-24 docs: Wave B fleet status sync |
+| Newer work | Some of the latest work may still be in open pull requests, not yet on this branch. |
+| Cloud capture | `perthsaver`: Chromium phone-size (412×915) walkthrough 21 s + 4 screenshots; page errors 1, console errors 1 |
+| Evidence files | Owner's private Google Drive folder *S.I.R.E. Fleet Evidence 2026-12-05*; SHA-256 hashes listed in the manifest there |
+| Real-phone test (Android 17) | NOT RUN: still needs the owner's phone |
+| Release | HOLD |
+
+**Archived in this pass** (moved to `archive/`, nothing deleted, nothing referenced them):
+
+- `package-lock (copy).json`: backup/copy
+<!-- SIRE-FLEET-STATUS:END -->
+
 **PerthSaver** is a Perth-first household savings, price intelligence, budgeting, and local-deals platform.
 
 It is much broader than a simple specials list. The current codebase combines local retail comparison, household financial planning, rewards, family features, and multiple monetisation foundations in one full-stack application.
